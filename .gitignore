@@ -1,0 +1,7 @@
+*.elf
+*.o
+*.lst
+*.map
+*.eep
+Debug/
+Release/
